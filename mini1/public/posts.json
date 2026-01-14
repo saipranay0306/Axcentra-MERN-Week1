@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to React",
+    "category": "Frontend",
+    "description": "Learn the basics of components and props."
+  },
+  {
+    "id": 2,
+    "title": "Mastering CSS Grid",
+    "category": "Design",
+    "description": "Building responsive layouts with ease."
+  },
+  {
+    "id": 3,
+    "title": "JavaScript ES6+",
+    "category": "JS",
+    "description": "Essential JS features for React development."
+  },
+  {
+    "id": 4,
+    "title": "State and Events",
+    "category": "React",
+    "description": "Handling user interaction in your apps."
+  }
+]
